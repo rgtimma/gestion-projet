@@ -1,0 +1,13 @@
+@use '@angular/material' as mat;
+
+html, body { height: 100%; margin: 0; font-family: Roboto, sans-serif; }
+
+// Global styles
+.mat-mdc-snack-bar-container {
+  &.success { --mdc-snackbar-container-color: #4caf50; }
+  &.error { --mdc-snackbar-container-color: #f44336; }
+}
+
+.page-header {
+  h1 { margin: 0 0 4px 0; }
+}
